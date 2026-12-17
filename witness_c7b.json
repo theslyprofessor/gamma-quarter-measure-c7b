@@ -1,0 +1,31 @@
+{
+  "constant": "C_7b",
+  "description": "Irrationality measure upper bound for Gamma(1/4) via rational-scaled clipped-disk uniform law over prajaybasu/gamma-measure (PALOMAR-2026-11-29-000123 v1)",
+  "live_record_bound": 676192086804691384797,
+  "live_record_reference": "Du2026-7b (PALOMAR-2026-12-16-000008 v1)",
+  "schedule": {
+    "q_s": 10,
+    "u_min": 6,
+    "m_h": 153,
+    "w_h": 186,
+    "b_h": 15320,
+    "tau_h": 91,
+    "rank_tenths": 18,
+    "outer_tenths": 36,
+    "slope_factor": 13933,
+    "slope_offset": 21
+  },
+  "conversion": {
+    "D": 49845000000,
+    "K": 3110974173,
+    "U": 3111005283,
+    "c": 4,
+    "m": 37415209536,
+    "J": 620659060506652254913
+  },
+  "t_partition": [
+    60, 75, 100, 140, 200, 300, 450, 700, 1100, 1800,
+    3000, 5000, 8500, 14000, 23000, 38000, 62000, 100000,
+    130000, 155000, 175000, 192000, 206000, 215000, 223260
+  ]
+}
